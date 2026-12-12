@@ -11,8 +11,6 @@ export default function Footer() {
         </div>
         <ul className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-mute">
           {nav.map((l) => <li key={l.href}><a href={l.href} className="hover:text-lime">{l.label}</a></li>)}
-          <li><a href={site.instagram} target="_blank" rel="noopener noreferrer" className="hover:text-lime">Instagram</a></li>
-          <li><a href={site.linkedin} target="_blank" rel="noopener noreferrer" className="hover:text-lime">LinkedIn</a></li>
           <li><a href={site.github} target="_blank" rel="noopener noreferrer" className="hover:text-lime">GitHub</a></li>
         </ul>
       </div>

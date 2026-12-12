@@ -11,7 +11,7 @@ npm run build            # production build
 ```
 
 ## Replace your details
-- `src/data/site.ts`: email, WhatsApp, Instagram, LinkedIn, GitHub, projects (live/details URLs), services, stack. Empty project URLs send visitors to the contact form.
+- `src/data/site.ts`: email, GitHub, projects (live/details URLs), services, stack. Empty project URLs send visitors to the contact form.
 - Portrait: add `public/portrait.jpg`, then swap the placeholder block in `src/components/About.tsx` for an `<img>`.
 - Project screenshots: add images to `public/projects/` and replace `<Mockup />` in `src/components/Work.tsx` with `<img loading="lazy" ... />`.
 - SEO: replace `YOUR-DOMAIN` in `public/robots.txt` and `public/sitemap.xml`; add `public/og-image.png` (1200x630).

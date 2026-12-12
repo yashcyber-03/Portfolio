@@ -4,10 +4,7 @@ export const site = {
   name: "Yash Supare",
   tagline: "Turning ideas into digital experiences.",
   email: "yashsupare913@gmail.com",
-  whatsapp: "https://wa.me/910000000000", // replace with your number, e.g. https://wa.me/91XXXXXXXXXX
-  instagram: "https://instagram.com/your-handle",
-  linkedin: "https://www.linkedin.com/in/your-handle",
-  github: "https://github.com/yashcyber-03/",
+  github: "https://github.com/your-handle",
 };
 
 export const nav = [
@@ -20,12 +17,11 @@ export const nav = [
 
 // EDIT HERE: live/details = URLs ("" sends visitors to the details popup / contact form). image = path like "/projects/cafe.webp" ("" shows the generated mockup).
 export const projects = [
-  { n: "01", name: "QORA AI", desc: "An interactive AI assistant experience featuring personalized conversations, voice interaction, and smart suggestions.", category: "AI / Web Development", tech: ["React", "AI API", "JavaScript"], live: "https://qora-seven.vercel.app/", details: "https://github.com/yashcyber-03/Qora", image: "/projects/qora.png" },
-  { n: "02", name: "Cafe Website", desc: "A modern cafe website with digital QR menu, customer ordering, and an admin dashboard.", category: "Web Design / Full-Stack Development", tech: ["React", "Firebase", "JavaScript"], live: "https://brew-and-bean-sable.vercel.app/", details: "https://github.com/yashcyber-03/Brew-and-Bean", image: "/projects/brew-bean.png" },
-  { n: "03", name: "Hospital Management System", desc: "A healthcare management platform designed to simplify hospital operations and patient management.", category: "Web Application", tech: ["React", "JavaScript", "Database"], live: "https://hospital-management-system-pearl-rho.vercel.app/", details: "https://github.com/yashcyber-03/Hospital-Management", image: "/projects/hospital.png" },
-  { n: "04", name: "Medical Plus Pharmacy", desc: "A pharmacy management solution focused on inventory, medicine management, and streamlined operations.", category: "Web Application", tech: ["React", "Database"], live: "https://medical-plus-pharmacy.vercel.app/", details: "https://github.com/yashcyber-03/Medical-Plus-Pharmacy", image: "/projects/medical-plus.png" },
-  { n: "05", name: "Daily Spend", desc: "A personal expense tracking website that helps users manage daily spending, monitor expenses, and track their financial habits through a simple, intuitive dashboard.", category: "Web Application", tech: ["React", "Tailwind CSS"], live: "https://dailyspend-ten.vercel.app/", details: "https://github.com/yashcyber-03/DailySpend", image: "/projects/dailyspend.png" },
-  { n: "06", name: "Daily Desk", desc: "A free all-in-one collection of online tools, built as a frontend-only site.", category: "Web Application", tech: ["React", "JavaScript", "Database"], live: "https://dailydesk-psi.vercel.app/", details: "https://github.com/yashcyber-03/Daily-Desk", image: "/projects/dailydesk.png" },
+  { n: "01", name: "Cafe Website", desc: "A modern cafe website with digital QR menu, customer ordering, and an admin dashboard.", category: "Web Design / Full-Stack Development", tech: ["React", "Firebase", "JavaScript"], live: "", details: "", image: "" },
+  { n: "02", name: "Hospital Management System", desc: "A healthcare management platform designed to simplify hospital operations and patient management.", category: "Web Application", tech: ["React", "JavaScript", "Database"], live: "", details: "", image: "" },
+  { n: "03", name: "Medical Plus Pharmacy", desc: "A pharmacy management solution focused on inventory, medicine management, and streamlined operations.", category: "Web Application", tech: ["React", "Database"], live: "", details: "", image: "" },
+  { n: "04", name: "QORA AI", desc: "An interactive AI assistant experience featuring personalized conversations, voice interaction, and smart suggestions.", category: "AI / Web Development", tech: ["React", "AI API", "JavaScript"], live: "", details: "", image: "" },
+  { n: "05", name: "Expense Tracker", desc: "A personal finance management application for tracking expenses, understanding spending habits, and managing budgets.", category: "Web Application", tech: ["React", "JavaScript", "Database"], live: "", details: "", image: "" },
 ];
 
 export const services = [

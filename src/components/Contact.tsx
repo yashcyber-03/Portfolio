@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from "react";
-import { Mail, MessageCircle, Instagram, Linkedin, Github, Loader2 } from "lucide-react";
+import { Mail, Github, Loader2 } from "lucide-react";
 import { site, projectTypes, budgets } from "../data/site";
 import { saveEnquiry } from "../lib/firebase";
 import Reveal, { Label } from "./Reveal";
@@ -33,7 +33,7 @@ export default function Contact() {
     }
   }
   const Err = ({ k }: { k: keyof Errors }) => errors[k] ? <p role="alert" className="mt-1 text-xs text-red-400">{errors[k]}</p> : null;
-  const links = [[Mail, "Email", `mailto:${site.email}`], [MessageCircle, "WhatsApp", site.whatsapp], [Instagram, "Instagram", site.instagram], [Linkedin, "LinkedIn", site.linkedin], [Github, "GitHub", site.github]] as const;
+  const links = [[Mail, "Email", `mailto:${site.email}`], [Github, "GitHub", site.github]] as const;
 
   return (
     <section id="contact" className="border-t border-line bg-card/40 py-24 md:py-32">
