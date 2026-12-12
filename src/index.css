@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html { scroll-behavior: smooth; }
+body { background: #111111; color: #F5F3ED; font-family: Inter, system-ui, sans-serif; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+::selection { background: #C5F36B; color: #111; }
+.display { font-family: Anton, Impact, sans-serif; text-transform: uppercase; line-height: 0.95; letter-spacing: 0.005em; }
+.wrap { max-width: 1280px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 56px); }
+section[id] { scroll-margin-top: 72px; }
+@media (pointer: fine) { html.has-cursor, html.has-cursor a, html.has-cursor button { cursor: none; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+:focus-visible { outline: 2px solid #C5F36B; outline-offset: 3px; }
