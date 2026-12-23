@@ -23,6 +23,7 @@ export const projects = [
   { n: "04", name: "Medical Plus Pharmacy", desc: "A pharmacy management solution focused on inventory, medicine management, and streamlined operations.", category: "Web Application", tech: ["React", "Database"], live: "https://medical-plus-pharmacy.vercel.app/", details: "https://github.com/yashcyber-03/Medical-Plus-Pharmacy", image: "/projects/medical-plus.png" },
   { n: "05", name: "Daily Spend", desc: "A personal finance management application for tracking expenses, understanding spending habits, and managing budgets.", category: "Web Application", tech: ["React", "JavaScript", "Database"], live: "https://dailyspend-ten.vercel.app/", details: "https://github.com/yashcyber-03/DailySpend", image: "/projects/dailyspend.png" },
   { n: "06", name: "Daily Desk", desc: "A free all-in-one collection of online tools, built as a frontend-only site.", category: "AI / Web Development", tech: ["TypeScript", "Tailwind CSS", "Vercel"], live: "https://dailydesk-psi.vercel.app/", details: "https://github.com/yashcyber-03/DailyDesk", image: "/projects/dailydesk.png" },
+  { n: "07", name: "RedLine", desc: "A responsive performance car showcase where you can browse 27 cars, compare any two and save your favourites.", category: "AI / Web Development", tech: ["HTML, CSS, JavaScript, React, Vite, GSAP (ScrollTrigger), Lucide React icons"], live: "https://redline-jet-ten.vercel.app/", details: "https://github.com/yashcyber-03/RedLine", image: "/projects/dailydesk.png" },
 ];
 
 export const services = [
