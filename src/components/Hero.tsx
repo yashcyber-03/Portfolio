@@ -1,6 +1,8 @@
 import { motion } from "framer-motion";
 import { ArrowDown } from "lucide-react";
 import { site } from "../data/site";
+import { INTRO_MS } from "./Intro";
+const D = INTRO_MS / 1000 - 0.1; // hero reveal starts as the intro curtain lifts
 const lines = [["I BUILD ", "DIGITAL"], ["EXPERIENCES THAT"], ["MAKE AN ", "IMPACT."]];
 const ticker = ["Business Websites", "Cafe Websites", "Portfolios", "Landing Pages", "Admin Dashboards"];
 
@@ -8,13 +10,13 @@ export default function Hero() {
   return (
     <section id="home" className="relative flex min-h-[calc(100svh-64px)] flex-col justify-between overflow-hidden">
       <div className="wrap flex flex-1 flex-col justify-center py-16">
-        <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.1 }} className="mb-8 text-xs uppercase tracking-[0.25em] text-mute">
+        <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: D + 0.1 }} className="mb-8 text-xs uppercase tracking-[0.25em] text-mute">
           Independent Web Developer · India
         </motion.p>
         <h1 className="display text-[clamp(2.9rem,10.5vw,9rem)]">
           {lines.map((l, i) => (
             <span key={i} className="block overflow-hidden pb-1">
-              <motion.span className="block" initial={{ y: "105%" }} animate={{ y: 0 }} transition={{ duration: 0.9, delay: 0.15 + i * 0.12, ease: [0.22, 1, 0.36, 1] }}>
+              <motion.span className="block" initial={{ y: "105%" }} animate={{ y: 0 }} transition={{ duration: 0.9, delay: D + 0.15 + i * 0.12, ease: [0.22, 1, 0.36, 1] }}>
                 {l[0]}{l[1] && <span className="text-lime">{l[1]}</span>}
               </motion.span>
             </span>
