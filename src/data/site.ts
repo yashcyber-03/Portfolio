@@ -4,7 +4,7 @@ export const site = {
   name: "Yash Supare",
   tagline: "Turning ideas into digital experiences.",
   email: "yashsupare913@gmail.com",
-  github: "https://github.com/your-handle",
+  github: "https://github.com/yashcyber-03",
 };
 
 export const nav = [
@@ -17,11 +17,15 @@ export const nav = [
 
 // EDIT HERE: live/details = URLs ("" sends visitors to the details popup / contact form). image = path like "/projects/cafe.webp" ("" shows the generated mockup).
 export const projects = [
-  { n: "01", name: "Cafe Website", desc: "A modern cafe website with digital QR menu, customer ordering, and an admin dashboard.", category: "Web Design / Full-Stack Development", tech: ["React", "Firebase", "JavaScript"], live: "", details: "", image: "" },
-  { n: "02", name: "Hospital Management System", desc: "A healthcare management platform designed to simplify hospital operations and patient management.", category: "Web Application", tech: ["React", "JavaScript", "Database"], live: "", details: "", image: "" },
-  { n: "03", name: "Medical Plus Pharmacy", desc: "A pharmacy management solution focused on inventory, medicine management, and streamlined operations.", category: "Web Application", tech: ["React", "Database"], live: "", details: "", image: "" },
-  { n: "04", name: "QORA AI", desc: "An interactive AI assistant experience featuring personalized conversations, voice interaction, and smart suggestions.", category: "AI / Web Development", tech: ["React", "AI API", "JavaScript"], live: "", details: "", image: "" },
-  { n: "05", name: "Expense Tracker", desc: "A personal finance management application for tracking expenses, understanding spending habits, and managing budgets.", category: "Web Application", tech: ["React", "JavaScript", "Database"], live: "", details: "", image: "" },
+  { n: "01", name: "QORA AI", desc: "An interactive AI assistant experience featuring personalized conversations, voice interaction, and smart suggestions.", category: "AI / Web Development", tech: ["React", "AI API", "JavaScript"], live: "", details: "https://github.com/yashcyber-03/Qora", image: "" },
+  { n: "02", name: "Cafe Website", desc: "A modern cafe website with digital QR menu, customer ordering, and an admin dashboard.", category: "Web Design / Full-Stack Development", tech: ["React", "Firebase", "JavaScript"], live: "", details: "https://github.com/yashcyber-03/Brew-and-Bean", image: "" },
+  { n: "03", name: "Hospital Management System", desc: "A healthcare management platform designed to simplify hospital operations and patient management.", category: "Web Application", tech: ["React", "JavaScript", "Database"], live: "", details: "https://github.com/yashcyber-03/Hospital-Management", image: "" },
+  { n: "04", name: "Medical Plus Pharmacy", desc: "A pharmacy management solution focused on inventory, medicine management, and streamlined operations.", category: "Web Application", tech: ["React", "Database"], live: "", details: "https://github.com/yashcyber-03/Medical-Plus-Pharmacy", image: "" },
+  { n: "05", name: "Daily Spend", desc: "A personal finance management application for tracking expenses, understanding spending habits, and managing budgets.", category: "Web Application", tech: ["React", "JavaScript", "Database"], live: "", details: "https://github.com/yashcyber-03/DailySpend", image: "" },
+  { n: "06", name: "Daily Desk", desc: "A free, privacy-friendly toolbox of 35+ browser-based tools for PDFs, images, calculators, text and productivity, with no sign-up and no file uploads.", category: "Web App, Productivity and Utility Tools", tech: ["Next.js 14, React, TypeScript, Tailwind CSS, pdf-lib, PDF.js, Canvas API, qrcode, Lucide icons, LocalStorage, Vercel"], live: "", details: "https://github.com/yashcyber-03/DailyDesk", image: "" },
+  { n: "07", name: "Task Flow", desc: "TaskFlow is a task management web app that helps users plan, track and complete tasks, with progress charts, reminders and a focus timer.", category: "Productivity / Web Application", tech: ["React, JavaScript, Tailwind CSS, Vite, Recharts, React Router, Firebase Authentication, Cloud Firestore"], live: "", details: "https://github.com/yashcyber-03/TaskFlow", image: "" },
+  { n: "08", name: "Lets's Travel", desc: "A travel discovery website to explore places across India, with trip guides, the best time to visit, an interactive map and a wishlist.", category: "Web Development (Travel & Tourism)", tech: ["HTML, CSS, JavaScript, React, Vite, GSAP, Leaflet, Wikipedia API, Wikimedia Commons API, Esri World Imagery"], live: "", details: "https://github.com/yashcyber-03/Let-s-Travel", image: "" },
+  { n: "09", name: "Red Line", desc: "A responsive performance car showcase where you can browse 27 cars, compare any two and save your favourites.", category: "Web Development (Frontend)", tech: ["HTML, CSS, JavaScript, React, Vite, GSAP (ScrollTrigger), Lucide React icons Vercel"], live: "", details: "https://github.com/yashcyber-03/RedLine", image: "" },
 ];
 
 export const services = [
